@@ -1,0 +1,35 @@
+<template>
+    <template lwc:if={loadComponent}>
+        <div class="slds-var-p-around_small container">
+            <div class="slds-grid slds-gutters">
+                <div class="slds-col slds-var-m-around_small movie-poster">
+                    <img src={MovieDetail.Poster} alt="Image Not Found" />
+                </div>
+
+                <div class="slds-col">
+                    <h1 class="movie-title slds-var-m-top_small">
+                        {MovieDetail.Title}
+                    </h1>
+                    <div class="slds-var-m-top_small movie-info">
+                        <p><b>Year : </b>{MovieDetail.Year}</p>
+                        <p><b>Rating : </b>{MovieDetail.imdbRating}</p>
+                        <p><b>Realesed : </b>{MovieDetail.Released}</p>
+                        <p><b>Genre : </b>{MovieDetail.Genre}</p>
+                        <p><b>Writer : </b>{MovieDetail.Writer}</p>
+                        <p><b>Actor : </b>{MovieDetail.Actors}</p>
+                        <p class="plot"><b>Plot : </b>{MovieDetail.Plot}</p>
+                        <p><b>Language : </b>{MovieDetail.Language}</p>
+                        <p>
+                            <lightning-icon
+                            size="x-small" icon-name="custom:custom1">
+                            </lightning-icon>&nbsp; &nbsp; {MovieDetail.Awards}
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </template>
+    <!-- <template lwc:else>
+        <lightning-spinner alternative-text="Loading" size="medium"></lightning-spinner>
+    </template> -->
+</template>
